@@ -72,6 +72,7 @@
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-jsx-a11y": "^6.8.0",
     "eslint-plugin-react-hooks": "^4.6.0",
+    "jest-environment-jsdom": "^30.4.1",
     "postcss": "^8.4.33",
     "prettier": "^3.2.5",
     "storybook": "^10.3.5",

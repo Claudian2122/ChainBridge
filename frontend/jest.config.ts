@@ -8,6 +8,8 @@ const config: Config = {
   setupFilesAfterEnv: ["<rootDir>/jest.setup.ts"],
   moduleNameMapper: { "^@/(.*)$": "<rootDir>/src/$1" },
   testMatch: ["**/__tests__/**/*.{ts,tsx}", "**/*.test.{ts,tsx}"],
+  // sats-connect ships as ESM; transform it so Jest can parse it.
+  transformIgnorePatterns: ["/node_modules/(?!(sats-connect)/)"],
   collectCoverageFrom: [
     "src/hooks/**/*.ts",
     "src/lib/**/*.ts",
